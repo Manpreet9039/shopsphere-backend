@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: shopsphere-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shopsphere
+    username: postgres
+    password: MMKK123@
+  jpa:
+    hibernate:
+      ddl-auto: validate   # schema is managed by SQL scripts / Flyway, not Hibernate auto-generation
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8080
